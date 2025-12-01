@@ -1,7 +1,5 @@
 # Stride Delegations - Google Apps Script
 
-This repository contains the implementation of a Stride governance proposal to **standardize Stride's delegation methodology across all host chains** where Stride provides liquid staking services.
-
 ## Overview
 
 This Google Apps Script automates the calculation and management of Stride's standardized delegation methodology. It:
@@ -233,6 +231,7 @@ Implemented in `computeCappedProportionalWeights()` (lines 1132-1251).
 2. Wait for all sheets to be created/updated
 
 **For flagship chains (Cosmos Hub, Osmosis, Celestia, dYdX):**
+
 3. Visit https://analytics.smartstake.io
 4. For each flagship chain, gather:
    - Governance participation data (votes on recent proposals)
